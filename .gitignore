@@ -1,0 +1,8 @@
+build
+build/**
+dist
+dist/**
+conf
+boopconf/boopy.ql
+.cache
+designed-system.log
